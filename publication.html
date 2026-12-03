@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Publication — AiR Lab</title>
 <link rel="icon" type="image/png" href="figures/logo/favicon.png" />
-<link rel="stylesheet" href="css/style.css" />
+<link rel="stylesheet" href="css/style.css?v=publication-tabs" />
 </head>
 <body data-page="publication">
 
@@ -37,7 +37,16 @@
   </div>
 </section>
 
-<section class="section">
+<div class="publication-switch">
+  <div class="container">
+    <div class="publication-tabs" role="tablist" aria-label="Publication lists">
+      <button type="button" role="tab" id="selected-paper-tab" aria-controls="selected-papers" aria-selected="true">Selected Paper</button>
+      <button type="button" role="tab" id="non-selected-paper-tab" aria-controls="non-selected-papers" aria-selected="false" tabindex="-1">Non-Selected Paper</button>
+    </div>
+  </div>
+</div>
+
+<section class="section" id="selected-papers" role="tabpanel" aria-labelledby="selected-paper-tab" tabindex="0">
   <div class="container">
 
     
@@ -180,12 +189,12 @@
     </div>
 
     <div class="pub-year">
-      <h2>2022</h2>
+      <h2>Before 2023</h2>
       <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Prior Depth-Based Multi-View Stereo Network for Online 3D Model Reconstruction</div>
           <div class="pub-authors">Soohwan Song*, Khang Truong Giang*, Daekyum Kim, Sungho Jo</div>
-          <div class="pub-venue">Pattern Recognition</div>
+          <div class="pub-venue">Pattern Recognition, 2022 (online first)</div>
           <div class="pub-links">
             <a class="pub-link" href="https://www.sciencedirect.com/science/article/pii/S003132032200677X" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=9KLvq4rg7zw&ab_channel=SoohwanSong" target="_blank" rel="noopener noreferrer">Video</a>
@@ -194,21 +203,15 @@
         <li class="pub-item">
           <div class="pub-title">Curvature-Guided Dynamic Scale Networks for Multi-View Stereo</div>
           <div class="pub-authors">Khang Truong Giang, Soohwan Song, Sungho Jo</div>
-          <div class="pub-venue">International Conference on Learning Representations (ICLR) <span class="badge">Top-Tier</span></div>
+          <div class="pub-venue">International Conference on Learning Representations (ICLR), 2022 <span class="badge">Top-Tier</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://arxiv.org/abs/2112.05999" target="_blank" rel="noopener noreferrer">PDF</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2021</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">View Path Planning via Online Multi-View Stereo for 3D Modeling of Large-Scale Structures</div>
           <div class="pub-authors">Soohwan Song, Daekyum Kim, Sunghee Choi</div>
-          <div class="pub-venue">IEEE Transactions on Robotics <span class="badge">Top-Tier</span></div>
+          <div class="pub-venue">IEEE Transactions on Robotics, 2021 (online first) <span class="badge">Top-Tier</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/9450826" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=02mv_0VlpJ4&ab_channel=SoohwanSong" target="_blank" rel="noopener noreferrer">Video</a>
@@ -217,22 +220,16 @@
         <li class="pub-item">
           <div class="pub-title">Sequential Depth Completion with Confidence Estimation for 3D Model Reconstruction</div>
           <div class="pub-authors">Khang Truong Giang*, Soohwan Song*, Daekyum Kim, Sunghee Choi</div>
-          <div class="pub-venue">IEEE Robotics and Automation Letters</div>
+          <div class="pub-venue">IEEE Robotics and Automation Letters, 2021</div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/9286507" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=rgxKBf1XqyQ&ab_channel=SoohwanSong" target="_blank" rel="noopener noreferrer">Video</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2020</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Online Coverage and Inspection Planning for 3D Modeling</div>
           <div class="pub-authors">Soohwan Song, Daekyum Kim, Sungho Jo</div>
-          <div class="pub-venue">Autonomous Robots</div>
+          <div class="pub-venue">Autonomous Robots, 2020</div>
           <div class="pub-links">
             <a class="pub-link" href="https://link.springer.com/article/10.1007/s10514-020-09936-7" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="http://nmail.kaist.ac.kr/wordpress/index.php/2018/11/14/6001/" target="_blank" rel="noopener noreferrer">Page</a>
@@ -242,81 +239,51 @@
         <li class="pub-item">
           <div class="pub-title">Active 3D Modeling via Online Multi-View Stereo</div>
           <div class="pub-authors">Soohwan Song, Daekyum Kim, Sungho Jo</div>
-          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA) <span class="badge">Top-Tier</span></div>
+          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA), 2020 <span class="badge">Top-Tier</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/9197089" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=htKdocVckIc&feature=emb_logo" target="_blank" rel="noopener noreferrer">Video</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=rvcMBQ1tLVo" target="_blank" rel="noopener noreferrer">Video 2</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2018</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Surface-Based Exploration for Autonomous 3D Modeling</div>
           <div class="pub-authors">Soohwan Song, Sungho Jo</div>
-          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA) <span class="badge">Top-Tier</span></div>
+          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA), 2018 <span class="badge">Top-Tier</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/8460862" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=a1b8rC9UNKs" target="_blank" rel="noopener noreferrer">Video</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2017</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Online Inspection Path Planning for Autonomous 3D Modeling Using a Micro-Aerial Vehicle</div>
           <div class="pub-authors">Soohwan Song, Sungho Jo</div>
-          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA) <span class="badge">Top-Tier</span></div>
+          <div class="pub-venue">IEEE International Conference on Robotics and Automation (ICRA), 2017 <span class="badge">Top-Tier</span></div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/7989737" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="https://www.youtube.com/watch?v=XxqthVWkwqU" target="_blank" rel="noopener noreferrer">Video</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2016</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">3D Reconstruction Using a Sparse Laser Scanner and a Single Camera for Outdoor Autonomous Vehicle</div>
           <div class="pub-authors">Honggu Lee, Soohwan Song, Sungho Jo</div>
-          <div class="pub-venue">IEEE International Conference on Intelligent Transportation Systems (ITSC)</div>
+          <div class="pub-venue">IEEE International Conference on Intelligent Transportation Systems (ITSC), 2016</div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/7795619" target="_blank" rel="noopener noreferrer">PDF</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2015</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Traversability Classification Using Super-Voxel Method in Unstructured Terrain</div>
           <div class="pub-authors">Soohwan Song, Sungho Jo</div>
-          <div class="pub-venue">Robot Intelligence Technology and Applications</div>
+          <div class="pub-venue">Robot Intelligence Technology and Applications, 2015</div>
           <div class="pub-links">
             <a class="pub-link" href="https://link.springer.com/chapter/10.1007/978-3-319-16841-8_53" target="_blank" rel="noopener noreferrer">PDF</a>
           </div>
         </li>
-      </ul>
-    </div>
-
-    <div class="pub-year">
-      <h2>2014</h2>
-      <ul class="pub-list">
         <li class="pub-item">
           <div class="pub-title">Boundary-Enhanced Supervoxel Segmentation for Sparse Outdoor LiDAR Data</div>
           <div class="pub-authors">Soohwan Song, Honggu Lee, Sungho Jo</div>
-          <div class="pub-venue">Electronics Letters</div>
+          <div class="pub-venue">Electronics Letters, 2014</div>
           <div class="pub-links">
             <a class="pub-link" href="https://ieeexplore.ieee.org/document/6975789" target="_blank" rel="noopener noreferrer">PDF</a>
             <a class="pub-link" href="http://nmail.kaist.ac.kr/wordpress/index.php/2014/12/12/segmentation-to-extract-objects-from-sparse-outdoor-lidar-data/" target="_blank" rel="noopener noreferrer">Page</a>
@@ -326,6 +293,139 @@
       </ul>
     </div>
 
+  </div>
+</section>
+
+<section class="section" id="non-selected-papers" role="tabpanel" aria-labelledby="non-selected-paper-tab" tabindex="0" hidden>
+  <div class="container">
+    <div class="pub-year">
+      <h2>2026</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Recovering Missing Geometry in City-Scale Gaussian Splatting with Generative Views</div>
+          <div class="pub-authors">Inseong Choi, Soohwan Song</div>
+          <div class="pub-venue">AICompS 2026 <span class="badge">International</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Budget-Constrained Aerial Re-Scanning for Large-Scale Urban Gaussian Splatting</div>
+          <div class="pub-authors">Sanggi Lee, Soohwan Song</div>
+          <div class="pub-venue">AICompS 2026 <span class="badge">International</span></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="pub-year">
+      <h2>2025</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">A Layered Information Model Framework for Standardizing Digital Twin Simulation</div>
+          <div class="pub-authors">Tae Min Kim, Seung Been Lee, Chan Young Lee, Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">Journal of Institute of Control, Robotics and Systems, December 2025 <span class="badge">Domestic</span></div>
+          <div class="pub-links">
+            <a class="pub-link" href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12485784" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Comparative Study of Information Models in Robot Simulators for Digital Twin</div>
+          <div class="pub-authors">Taemin Kim, Seungbeen Lee, Chanyoung Lee, Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">ICROS Annual Conference, June 2025 <span class="badge">Domestic</span></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="pub-year">
+      <h2>2024</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">TSP-Based Task Assignment for Multi-Task Multi-Agent Pickup and Delivery</div>
+          <div class="pub-authors">Seungbeen Lee, Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">ICROS Annual Conference, July 2024 <span class="badge">Domestic</span></div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="pub-year">
+      <h2>2023</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">A Review on Viewpoints and Path Planning for UAV-Based 3-D Reconstruction</div>
+          <div class="pub-authors">Mehdi Maboudi, MohammadReza Homaei, Soohwan Song, Shirin Malihi, Mohammad Saadatseresht, Markus Gerke</div>
+          <div class="pub-venue">IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, vol. 16, pp. 5026-5048, 2023 <span class="badge">International</span></div>
+          <div class="pub-links">
+            <a class="pub-link" href="https://doi.org/10.1109/JSTARS.2023.3276427" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Design and Experimentation of Remote Driving System for Robotic Speed Sprayer Operating in Orchard Environment</div>
+          <div class="pub-authors">Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">ETRI Journal, vol. 45, no. 3, pp. 479-491, 2023 <span class="badge">International</span></div>
+          <div class="pub-links">
+            <a class="pub-link" href="https://doi.org/10.4218/etrij.2022-0079" target="_blank" rel="noopener noreferrer">Paper</a>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="pub-year">
+      <h2>Before 2023</h2>
+      <ul class="pub-list">
+        <li class="pub-item">
+          <div class="pub-title">Corridor Occupancy-Based Multi-Agent Pathfinding in Topological Maps</div>
+          <div class="pub-authors">Soohwan Song, Kiin Na, Wonpil Yu</div>
+          <div class="pub-venue">International Conference on Information and Communication Technology Convergence (ICTC), October 2022 <span class="badge">International</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Multi-Agent Pathfinding on Topological Maps</div>
+          <div class="pub-authors">Soohwan Song, Kiin Na, Wonpil Yu</div>
+          <div class="pub-venue">ICROS Annual Conference, June 2022 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Fleet Management System Design and Simulator Development</div>
+          <div class="pub-authors">Kiin Na, Soohwan Song, Wonpil Yu</div>
+          <div class="pub-venue">ICROS Annual Conference, June 2022 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Study on Remote Driving System for Driving Assistance of Robotic Speed Sprayer</div>
+          <div class="pub-authors">Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">ICROS Annual Conference, June 2022 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Depth-Sensor-Based Row-Following Method for Autonomous Driving of Agricultural Vehicles</div>
+          <div class="pub-authors">Soohwan Song, Wonpil Yu</div>
+          <div class="pub-venue">International Conference on Control, Automation and Systems (ICCAS), October 2021 <span class="badge">International</span> <span class="badge">Best Poster Paper</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">A Remote Driving Interface for Robot Speed Sprayer in Orchard Environment</div>
+          <div class="pub-authors">Wonpil Yu, Soohwan Song</div>
+          <div class="pub-venue">International Conference on Control, Automation and Systems (ICCAS), October 2021 <span class="badge">International</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Receding Horizon Next-Best-View Planner Based Voronoi-Biased 3D Multi-Robot Exploration Algorithm</div>
+          <div class="pub-authors">Jaeho Lee, Chaeju Lee, Woochang Jung, Soohwan Song, Sungho Jo</div>
+          <div class="pub-venue">Korea Information Processing Society Fall Conference, October 2016 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Improving Document Classification Using Fine-Grained Weights</div>
+          <div class="pub-authors">Soohwan Song, Changhwan Lee</div>
+          <div class="pub-venue">International Conference on Industrial, Engineering and Other Applications of Applied Intelligent Systems, June 2014 <span class="badge">International</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Traversable Ground Extraction Using Super-Voxel Method in Unstructured Terrain</div>
+          <div class="pub-authors">Soohwan Song, Sungho Jo</div>
+          <div class="pub-venue">ICROS Annual Conference, May 2014 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Improving Multi-Label Classification of Documents Using Co-Training</div>
+          <div class="pub-authors">Changhwan Lee, Soohwan Song</div>
+          <div class="pub-venue">Journal of KISS: Databases, vol. 40, no. 6, pp. 406-410, 2013 <span class="badge">Domestic</span></div>
+        </li>
+        <li class="pub-item">
+          <div class="pub-title">Value Weighted Multinomial Naive Bayesian Learning for Document Classification</div>
+          <div class="pub-authors">Soohwan Song, Changhwan Lee</div>
+          <div class="pub-venue">Korean Institute of Information Scientists and Engineers Fall Conference, October 2012 <span class="badge">Domestic</span> <span class="badge">Best Presentation Paper</span></div>
+        </li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -351,6 +451,6 @@
   </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=publication-tabs"></script>
 </body>
 </html>

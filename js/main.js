@@ -33,6 +33,40 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 
+  const publicationTabs = Array.from(document.querySelectorAll(".publication-tabs [role='tab']"));
+
+  if (publicationTabs.length) {
+    const selectTab = (selectedTab) => {
+      publicationTabs.forEach((tab) => {
+        const selected = tab === selectedTab;
+        tab.setAttribute("aria-selected", String(selected));
+        tab.tabIndex = selected ? 0 : -1;
+        document.getElementById(tab.getAttribute("aria-controls")).hidden = !selected;
+      });
+    };
+
+    publicationTabs.forEach((tab, index) => {
+      tab.addEventListener("click", () => selectTab(tab));
+      tab.addEventListener("keydown", (event) => {
+        const count = publicationTabs.length;
+        let nextIndex;
+
+        switch (event.key) {
+          case "ArrowLeft": nextIndex = (index + count - 1) % count; break;
+          case "ArrowRight": nextIndex = (index + 1) % count; break;
+          case "Home": nextIndex = 0; break;
+          case "End": nextIndex = count - 1; break;
+          default: return;
+        }
+
+        event.preventDefault();
+        const nextTab = publicationTabs[nextIndex];
+        selectTab(nextTab);
+        nextTab.focus();
+      });
+    });
+  }
+
   document.querySelectorAll("a.watch-link").forEach((link) => {
     const match = link.href.match(
       /(?:youtu\.be\/|youtube\.com\/watch\?v=)([\w-]+)/
